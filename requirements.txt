@@ -1,0 +1,5 @@
+fastapi>=0.115,<1
+uvicorn>=0.30,<1
+trimesh>=4.0,<5
+numpy>=1.26
+python-multipart>=0.0.9
