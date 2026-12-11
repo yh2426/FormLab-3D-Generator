@@ -5,7 +5,7 @@ This prototype includes external STL/GLB file upload and in-browser preview, a p
 ## Start
 
 ```bash
-cd model_lab
+
 python -m pip install -r requirements.txt
 python -m uvicorn app:app --reload
 ```
